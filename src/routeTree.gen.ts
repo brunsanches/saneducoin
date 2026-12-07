@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as ComunidadeRouteImport } from './routes/comunidade'
+import { Route as NovidadesRouteImport } from './routes/novidades'
 import { Route as PerfilRouteImport } from './routes/perfil'
 import { Route as TrilhasRouteImport } from './routes/trilhas'
 import { Route as AulaIdRouteImport } from './routes/aula.$id'
@@ -34,6 +35,11 @@ const AppRoute = AppRouteImport.update({
 const ComunidadeRoute = ComunidadeRouteImport.update({
   id: '/comunidade',
   path: '/comunidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NovidadesRoute = NovidadesRouteImport.update({
+  id: '/novidades',
+  path: '/novidades',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PerfilRoute = PerfilRouteImport.update({
@@ -82,6 +88,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
   '/comunidade': typeof ComunidadeRoute
+  '/novidades': typeof NovidadesRoute
   '/perfil': typeof PerfilRoute
   '/trilhas': typeof TrilhasRoute
   '/aula/$id': typeof AulaIdRoute
@@ -95,6 +102,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
   '/comunidade': typeof ComunidadeRoute
+  '/novidades': typeof NovidadesRoute
   '/perfil': typeof PerfilRoute
   '/trilhas': typeof TrilhasRoute
   '/aula/$id': typeof AulaIdRoute
@@ -109,6 +117,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
   '/comunidade': typeof ComunidadeRoute
+  '/novidades': typeof NovidadesRoute
   '/perfil': typeof PerfilRoute
   '/trilhas': typeof TrilhasRoute
   '/aula/$id': typeof AulaIdRoute
@@ -124,6 +133,7 @@ export interface FileRouteTypes {
     | '/'
     | '/app'
     | '/comunidade'
+    | '/novidades'
     | '/perfil'
     | '/trilhas'
     | '/aula/$id'
@@ -137,6 +147,7 @@ export interface FileRouteTypes {
     | '/'
     | '/app'
     | '/comunidade'
+    | '/novidades'
     | '/perfil'
     | '/trilhas'
     | '/aula/$id'
@@ -150,6 +161,7 @@ export interface FileRouteTypes {
     | '/'
     | '/app'
     | '/comunidade'
+    | '/novidades'
     | '/perfil'
     | '/trilhas'
     | '/aula/$id'
@@ -164,6 +176,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AppRoute: typeof AppRoute
   ComunidadeRoute: typeof ComunidadeRoute
+  NovidadesRoute: typeof NovidadesRoute
   PerfilRoute: typeof PerfilRoute
   TrilhasRoute: typeof TrilhasRoute
   AulaIdRoute: typeof AulaIdRoute
@@ -195,6 +208,13 @@ declare module '@tanstack/react-router' {
       path: '/comunidade'
       fullPath: '/comunidade'
       preLoaderRoute: typeof ComunidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/novidades': {
+      id: '/novidades'
+      path: '/novidades'
+      fullPath: '/novidades'
+      preLoaderRoute: typeof NovidadesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/perfil': {
@@ -260,6 +280,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AppRoute: AppRoute,
   ComunidadeRoute: ComunidadeRoute,
+  NovidadesRoute: NovidadesRoute,
   PerfilRoute: PerfilRoute,
   TrilhasRoute: TrilhasRoute,
   AulaIdRoute: AulaIdRoute,

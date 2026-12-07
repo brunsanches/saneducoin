@@ -1,5 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Flame, Zap, BookOpen } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { Flame, Zap, BookOpen, Sparkles, ChevronRight } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { BADGES, currentLevel, game, useGame } from "@/lib/game";
 import { LESSONS } from "@/data/lessons";
@@ -55,9 +55,17 @@ function Perfil() {
           );
         })}
       </div>
+      <Link
+        to="/novidades"
+        className="mt-8 flex h-14 w-full items-center gap-3 rounded-2xl bg-card px-4 font-bold shadow-card"
+      >
+        <Sparkles className="h-5 w-5 text-brand" />
+        <span className="flex-1">Novidades do app</span>
+        <ChevronRight className="h-5 w-5 text-muted-foreground" />
+      </Link>
       <button
         onClick={() => confirm("Apagar todo o seu progresso?") && game.reset()}
-        className="mt-8 h-14 w-full rounded-2xl border-2 font-bold text-destructive"
+        className="mt-4 h-14 w-full rounded-2xl border-2 font-bold text-destructive"
       >
         Zerar progresso
       </button>
