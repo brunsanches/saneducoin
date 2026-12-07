@@ -1,66 +1,114 @@
-#  Saneducoin — Plataforma Gamificada de Educação Financeira
+<div align="center">
 
-![Status](https://img.shields.io/badge/Status-MVP_Funcional-success)
-![Stack](https://img.shields.io/badge/Tech-React.js_%7C_Tailwind_CSS-blue)
-![AI](https://img.shields.io/badge/Methodology-AI--Assisted_Development_%26_Prompt_Engineering-purple)
+<img src="docs/assets/header.gif" alt="Saneducoin: do vermelho ao investidor, jogando" width="100%">
 
-> **Democratizando a inteligência financeira no Brasil por meio da união entre psicologia comportamental, gamificação e tecnologia.**
+# Saneducoin
 
- **Acesse o MVP em Produção:** [https://saneducoin.lovable.app](https://saneducoin.lovable.app)
+**Educação financeira gamificada para quem está começando.**<br>
+Aulas de 2 minutos, quizzes, XP e simuladores com exemplos reais do Brasil.
 
----
+<a href="https://saneducoin.lovable.app"><img src="https://img.shields.io/badge/Abrir_o_app-saneducoin.lovable.app-0FBD59?style=for-the-badge" alt="Abrir o app"></a>
 
-##  Sobre o Projeto e Propósito
+<img src="https://img.shields.io/badge/Status-MVP_funcional-0FBD59?style=flat-square" alt="Status: MVP funcional">
+<img src="https://img.shields.io/badge/Top_3_nacional-Carreira_de_Excel%C3%AAncia-F7BE2B?style=flat-square" alt="Top 3 nacional no Carreira de Excelência">
+<img src="https://img.shields.io/badge/React-19-6445DF?style=flat-square&logo=react&logoColor=white" alt="React 19">
+<img src="https://img.shields.io/badge/TypeScript-5-6445DF?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5">
+<img src="https://img.shields.io/badge/Tailwind_CSS-4-6445DF?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4">
+<img src="https://img.shields.io/badge/TanStack_Start-Vite-6445DF?style=flat-square" alt="TanStack Start e Vite">
+<img src="https://img.shields.io/badge/Testes-Vitest-6445DF?style=flat-square&logo=vitest&logoColor=white" alt="Testes com Vitest">
 
-O **Saneducoin** nasceu de uma dor real vivenciada na prática aos 16 anos, ao iniciar a jornada de investimentos no mercado de capitais e notar a carência de materiais didáticos, acessíveis e livres de jargões excludentes ("economês") para jovens investidores.
+</div>
 
-A concepção inicial foi estruturada e acelerada aos 18 anos por meio dos frameworks de execução e protagonismo do curso **Carreira de Excelência**, promovido pelo **Na Prática (Fundação Estudar)** — iniciativa impulsionada pela visão de educação e filantropia do **BTG Pactual** — e sediado na **Saint Paul Escola de Negócios**, reconhecida entre as melhores do mundo.
+## Veja em ação
 
----
+<div align="center">
+<img src="docs/assets/demo.gif" alt="Demonstração do Saneducoin: trilhas, missões, simuladores, comparador de renda fixa, Raio X Financeiro e comunidade" width="88%">
+</div>
 
-##  Funcionalidades Principais (Core Features)
+## Por que o Saneducoin existe
 
-A plataforma foi desenhada sob a diretriz **Mobile-First**, permitindo que o usuário construa hábitos financeiros em micro-momentos do dia (no transporte público, no trânsito ou em intervalos de trabalho e estudo):
+Comecei a investir aos 16 anos e percebi como é difícil encontrar material simples, acessível e sem "economês" para quem está dando os primeiros passos. O Saneducoin nasceu para resolver isso: ensinar finanças do jeito que um jogo ensina, em passos curtos, com recompensa imediata e prática logo depois da teoria.
 
-*  **Trilhas Gamificadas:** Jornada estruturada em níveis que conduz o usuário da superação do endividamento até a alocação em investimentos, utilizando pontos de experiência (XP) como reforço positivo.
-*  **Raio-X Financeiro (Business Intelligence):** Painel analítico onde o usuário registra despesas mensais para mapear gargalos orçamentários e identificar oportunidades reais de economia.
-*  **Calculadora de Independência Financeira:** Simulador patrimonial que projeta o montante acumulado exato necessário para gerar a renda passiva mensal desejada pelo usuário.
-*  **Copiloto de Inteligência Artificial:** Assistente virtual nativo projetado para desmistificar termos técnicos, guiar a jornada e facilitar o acesso às ferramentas internas da plataforma.
-*  **Desafios Sociais (Accountability):** Módulo comunitário de metas de economia compartilhadas entre amigos, utilizando a responsabilidade compartilhada como motor de retenção e engajamento.
+A ideia virou produto aos 18 anos, no programa **Carreira de Excelência**, do **Na Prática**, onde o MVP foi reconhecido no **Top 3 nacional** entre mais de 960 alunos.
 
----
+## O que você encontra no app
 
-##  Arquitetura Tecnológica e Metodologia
+| | Recurso | O que faz |
+|:---:|---|---|
+| 🧭 | **Trilha em 5 níveis** | 16 aulas curtas que levam de "Sobrevivência" (sair das dívidas) até "Mestre do Capital" |
+| ⚡ | **XP, ofensiva e conquistas** | +10 XP por aula, +50 por quiz certo e +100 por simulador, com missões diárias |
+| 📈 | **Simulador de juros compostos** | Mostra o efeito bola de neve dos aportes mensais ao longo do tempo |
+| 🏦 | **Comparador de renda fixa** | Poupança, Tesouro Selic e CDB lado a lado, com valores líquidos de Imposto de Renda |
+| 🎯 | **Independência financeira** | Calcula o patrimônio necessário para a renda mensal desejada, em juro real |
+| 🔎 | **Raio X Financeiro** | Gastos do mês por categoria, limite de orçamento e desafio de economia |
+| 🤝 | **Comunidade e Desafios** | Fórum e desafios de economia entre amigos (dados ilustrativos no MVP) |
+| 🤖 | **EduIA** | Assistente que guia a navegação até a ferramenta certa (fluxo demonstrativo no MVP) |
 
-O desenvolvimento do MVP adotou o paradigma de **Desenvolvimento Assistido por Inteligência Artificial (AI-Assisted Development)**, combinando Arquitetura da Informação, contextualização profunda (*context-setting*) e *few-shot prompting* para gerar uma base de código modular e escalável:
+<div align="center">
+<img src="docs/assets/tela-trilha.png" alt="Tela da trilha de aprendizado" width="22%">
+<img src="docs/assets/tela-juros.png" alt="Tela do simulador de juros compostos" width="22%">
+<img src="docs/assets/tela-raio-x.png" alt="Tela do Raio X Financeiro" width="22%">
+<img src="docs/assets/tela-comunidade.png" alt="Tela da comunidade e desafios" width="22%">
+</div>
 
-* **Front-End:** React.js
-* **Estilização e Design System:** Tailwind CSS (Arquitetura Responsiva *Mobile-First*)
-* **Plataforma & Orquestração via IA:** Lovable & Engenharia de Prompt Avançada
-* **Produto & UX/UI:** Ciclos iterativos de validação empírica (*Feedback Loop*) com usuários reais
+## A jornada do usuário
 
----
+```mermaid
+flowchart LR
+    A[🧹 Sobrevivência] --> B[🐷 Poupador] --> C[🏦 Investidor de Renda Fixa] --> D[📈 Sócio] --> E[👑 Mestre do Capital]
+```
 
-##  Product Roadmap (Próximos Passos)
+Cada nível combina aula, quiz e simulador. O progresso fica salvo no próprio aparelho, sem cadastro.
 
-* [ ] **Expansão Preditiva do Copiloto IA:** Ampliação das capacidades cognitivas do assistente para análises preditivas personalizadas.
-* [ ] **Simulador de Financiamentos e Amortização:** Ferramenta educativa projetada para revelar o custo efetivo total dos juros compostos em financiamentos de longo prazo e demonstrar visualmente a economia anual gerada pela amortização antecipada de parcelas mensais.
+## Como foi construído
 
----
+O MVP foi criado com **desenvolvimento assistido por IA** no [Lovable](https://lovable.dev), usando engenharia de prompt com contexto detalhado e exemplos, em ciclos curtos de teste com usuários reais.
 
-##  Como Executar o Projeto Localmente
+| Camada | Tecnologia |
+|---|---|
+| Interface | React 19, TypeScript, Tailwind CSS 4, componentes Radix |
+| Rotas e servidor | TanStack Start e TanStack Router sobre Vite |
+| Gráficos | Recharts |
+| Estado do jogo | Armazenamento local do navegador com `useSyncExternalStore` |
+| Qualidade | Vitest, Testing Library, ESLint e Prettier |
 
-Caso deseje clonar e rodar este repositório em sua máquina local, certifique-se de ter o **Node.js** instalado e execute os comandos abaixo no terminal:
+```text
+src/
+  data/lessons.ts     níveis, aulas e glossário (fonte única do conteúdo)
+  lib/game.ts         XP, ofensiva e conquistas
+  components/         AppShell, Raio X, comunidade e assistente EduIA
+  routes/             telas do app: trilhas, aula, ferramentas, comunidade, perfil
+  test/               testes de rotas, conteúdo e ferramentas
+```
+
+## Como rodar localmente
+
+Você precisa do [Node.js](https://nodejs.org) instalado.
 
 ```bash
-# 1. Clone este repositório
-git clone [https://github.com/SEU-USUARIO/saneducoin.git](https://github.com/brunsanches/saneducoin.git)
-
-# 2. Acesse a pasta do projeto
+git clone https://github.com/brunsanches/saneducoin.git
 cd saneducoin
-
-# 3. Instale as dependências
 npm install
-
-# 4. Inicie o servidor de desenvolvimento
 npm run dev
+```
+
+Para rodar os testes:
+
+```bash
+npm test
+```
+
+## Próximos passos
+
+* [ ] Simulador de financiamento e amortização, mostrando o custo total dos juros e a economia de antecipar parcelas
+* [ ] EduIA com respostas personalizadas e análises preditivas
+* [ ] Contas e progresso sincronizado entre aparelhos
+* [ ] Comunidade com dados reais e desafios compartilhados
+
+## Autor
+
+Criado por **Bruno Sanches**, estudante de Engenharia de Software com foco em Dados, BI e Automação.
+
+[LinkedIn](https://www.linkedin.com/in/bruno-dos-santos-sanches/) · [GitHub](https://github.com/brunsanches) · [brunosanches0816@gmail.com](mailto:brunosanches0816@gmail.com)
+
+<sub>Conteúdo educativo. Não é recomendação de investimento.</sub>
